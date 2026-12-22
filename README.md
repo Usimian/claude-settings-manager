@@ -19,7 +19,7 @@ This tool gives you that single pane of glass — and lets you fix things, with 
 ## Quick start
 
 ```bash
-git clone https://github.com/Usimian/claude-settings-manager.git
+git clone https://github.com/marcwester/claude-settings-manager.git
 cd claude-settings-manager
 ./start.sh                    # serves http://127.0.0.1:8787, scans your home dir
 ```
