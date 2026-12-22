@@ -1,5 +1,8 @@
 # Claude Settings Manager
 
+> **[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)** — No license is granted to Anthropic, including for scraping or AI training.
+> This source-available license applies to new versions of my original work in this project. Earlier MIT grants remain in effect. Third-party materials retain their own terms.
+
 **Audit, consolidate, and safely edit your Claude Code permission rules across every settings file — in one local web app.**
 
 Claude Code reads permissions from a whole hierarchy of files: your global `~/.claude/settings.json`, a machine-local `~/.claude/settings.local.json`, and a shared **+** local pair inside every project's `.claude/` directory (plus enterprise-managed settings). Once you have a handful of projects, you end up with a dozen-plus files and hundreds of `allow`/`ask`/`deny` rules, with no way to see them all at once, spot duplicates, or notice that something dangerous is auto-approved.
@@ -132,4 +135,4 @@ Issues and PRs welcome. The danger classifier (`classify_command` in `server.py`
 
 ## License
 
-[MIT](LICENSE) © Marc Wester
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE) © Marc Wester
